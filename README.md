@@ -28,7 +28,9 @@ I am learning Artificial Intelligence, Machine Learning, Robotics, Electronics, 
 
 ## 📊 GitHub Stats
 
-![Jatin's GitHub stats](https://github-readme-stats.vercel.app/api?username=lalchandanijatin1-cyber&show_icons=true)
+## 📊 GitHub Stats
+
+![Jatin's GitHub Stats](https://github-readme-stats.vercel.app/api?username=lalchandanijatin1-cyber&show_icons=true&theme=tokyonight&hide_border=true)
 <!--
 **lalchandanijatin1-cyber/lalchandanijatin1-cyber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
