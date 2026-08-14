@@ -1,6 +1,6 @@
 # Hi 👋 I'm Jatin
 
-🤖 AI & Robotics Enthusiast
+🤖[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=AI+%26+Robotics+Enthusiast;Learning+Artificial+Intelligence;Building+Intelligent+Robots;Exploring+Generative+AI)](https://git.io/typing-svg)
 
 I am learning Artificial Intelligence, Machine Learning, Robotics, Electronics, PCB Design, and Web Development.
 
