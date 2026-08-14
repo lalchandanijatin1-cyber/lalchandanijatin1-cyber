@@ -26,11 +26,8 @@ I am learning Artificial Intelligence, Machine Learning, Robotics, Electronics, 
 [View my AI Learning Journey](https://github.com/lalchandanijatin1-cyber/Ai-Journey)
 
 
-## 📊 GitHub Stats
 
-## 📊 GitHub Stats
 
-![Jatin's GitHub Stats](https://github-stats-extended.vercel.app/api?username=lalchandanijatin1-cyber&theme=tokyonight)
 <!--
 **lalchandanijatin1-cyber/lalchandanijatin1-cyber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
