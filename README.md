@@ -25,7 +25,7 @@ I am learning Artificial Intelligence, Machine Learning, Robotics, Electronics, 
 
 [View my AI Learning Journey](https://github.com/lalchandanijatin1-cyber/Ai-Journey)
 
-## github stats
+
 ## 📊 GitHub Stats
 
 ![Jatin's GitHub stats](https://github-readme-stats.vercel.app/api?username=lalchandanijatin1-cyber&show_icons=true)
