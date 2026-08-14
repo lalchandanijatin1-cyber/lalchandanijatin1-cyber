@@ -1,6 +1,6 @@
 # Hi 👋 I'm Jatin
 
-🤖[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=AI+%26+Robotics+Enthusiast;Learning+Artificial+Intelligence;Building+Intelligent+Robots;Exploring+Generative+AI)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=AI+%26+Robotics+Enthusiast;Learning+Artificial+Intelligence;Building+Intelligent+Robots;Exploring+Generative+AI)](https://git.io/typing-svg)
 
 I am learning Artificial Intelligence, Machine Learning, Robotics, Electronics, PCB Design, and Web Development.
 
@@ -25,6 +25,10 @@ I am learning Artificial Intelligence, Machine Learning, Robotics, Electronics, 
 
 [View my AI Learning Journey](https://github.com/lalchandanijatin1-cyber/Ai-Journey)
 
+## github stats
+## 📊 GitHub Stats
+
+![Jatin's GitHub stats](https://github-readme-stats.vercel.app/api?username=lalchandanijatin1-cyber&show_icons=true)
 <!--
 **lalchandanijatin1-cyber/lalchandanijatin1-cyber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
