@@ -1,32 +1,22 @@
 <div align="center">
+<img src="./assets/profile.jpg" width="200" alt="Jatin Lalchandani">
 
 # Hi 👋, I'm Jatin Lalchandani
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=AI+%26+Machine+Learning+Enthusiast;Robotics+%26+Automation+Engineer;Developer;Building+Intelligent+Systems" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=AI+%26+Machine+Learning+Enthusiast;Robotics+%26+Automation+Engineer;Developer;Building+Intelligent+Systems" alt="Typing SVG">
 
 **Robotics & Automation Engineering Student | AI/ML Enthusiast | Builder**
 
-📍 India  |  🎓 B.Tech in Robotics and Automation Engineering
-
+📍 India &nbsp;|&nbsp; 🎓 B.Tech in Robotics and Automation Engineering
 </div>
 
 ---
 
 ## 🧠 About Me
 
-I'm a **Robotics and Automation Engineering student at K.K. Wagh Institute of Engineering Education and Research, Nashik**, passionate about building technology that solves real-world problems.
+**Robotics and Automation Engineering student** at K.K. Wagh Institute of Engineering Education and Research, Nashik, building at the intersection of **hardware and AI** — from PCB design and embedded systems to machine learning and web development. I lead **Mecha Dojo**, a student robotics club, and build on the drone/robotics team **Team Flyers**.
 
-My work combines **robotics, embedded systems, electronics, PCB design, artificial intelligence, machine learning, and software development**. I enjoy taking an idea from a schematic or concept and turning it into a working prototype.
-
-On the hardware side, I work with tools such as **Fusion 360, EasyEDA, Tinkercad, MATLAB, microcontrollers, sensors, motors, and PCB design**.
-
-Alongside robotics, I'm developing my skills in **AI, Machine Learning, Python, Flask, and web development** so I can build systems that are not only functional, but also intelligent and usable.
-
-I also lead **Mecha Dojo**, a student robotics club, and have worked on drone and robotics projects with **Team Flyers** at K.K. Wagh.
-
-I believe in **learning by building, documenting my progress, and sharing what I learn**.
-
-> My goal is to combine **AI, software, electronics, robotics, and business** to build useful products that solve real problems.
+> My goal: combine **AI, software, electronics, robotics, and business** to build useful products that solve real problems.
 
 ---
 
@@ -221,12 +211,6 @@ I want to create products that are not only technically interesting, but also **
 K.K. Wagh Institute of Engineering Education and Research
 **2025 – 2029**
 
-### Certifications & Achievements
-
-* MATLAB Onramp Certification
-* PCB Design Course
-* Canva Design Practice — 10 Designs Completed
-* Certificate of Participation — PKP Mumbai Hackathon 2025, Technoxian
 
 ---
 
