@@ -1,5 +1,4 @@
 <div align="center">
-<img src="./assets/profile.jpg" width="200" alt="Jatin Lalchandani">
 
 # Hi 👋, I'm Jatin Lalchandani
 
