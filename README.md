@@ -235,7 +235,7 @@ K.K. Wagh Institute of Engineering Education and Research
 
 <div align="center">
 
-<i>Hindi & Sindhi (Native) · English (Fluent) · Tamil (Learning)</i>
+<i>·Hindi  ·Sindhi  · English  · Tamil </i>
 
 </div>
 
